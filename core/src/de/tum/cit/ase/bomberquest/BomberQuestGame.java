@@ -259,7 +259,7 @@ public class BomberQuestGame extends Game {
     // This design was necessary to maintain a consistent time reference across multiple game instances.
     // The extensive game menu mechanics require synchronized timing between different screens, making it impractical
     // to encapsulate the time management within individual objects or separate classes.
-    private float savedTime = 5 * 60f;
+    private float savedTime = 4 * 60f;
 
 
     public float getSavedTime() {
@@ -271,7 +271,7 @@ public class BomberQuestGame extends Game {
     }
 
     public void resetTime(){
-        savedTime = 5*60f;
+        savedTime = 4 * 60f;
     }
 
 
