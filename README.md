@@ -1,5 +1,7 @@
 # BomberQuest
 
+Built by Chris Issa and Tobias Horn for the Introduction to Programming course at TUM.
+
 A Java/LibGDX game inspired by the classic **Bomberman**. Navigate through tiled maps, place bombs to destroy obstacles (and enemies), collect power-ups, and attempt to reach the exit before time runs out. An **A\* pathfinding** algorithm gives enemies intelligent movement. Enjoy custom music, custom map loading, and robust settings (including persistent key bindings).
 
 ![Gameplay Main Screen](assets/gamePlayScreenshots/gamePlayMain.png)
